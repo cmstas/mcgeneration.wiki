@@ -1,1 +1,1 @@
-Welcome to the genesis wiki!
+[[/images/genesis_intro.png|Genesis Intro]]
